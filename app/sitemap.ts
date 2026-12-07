@@ -30,10 +30,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/company/methodology",
     "/company/editorial-policy",
     "/company/affiliate-disclosure",
-    "/company/privacy",
-    "/company/terms",
-    "/company/dmca",
-    "/company/adults-only",
   ].map((page) => makeUrl(page, 0.75, "monthly"));
 
   const blogSlugs = [
@@ -46,33 +42,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     "cam-to-cam-quebec",
     "meilleurs-sites-webcams-quebec",
-    "jerkmate-quebec",
-    "livejasmin-quebec",
-    "bongacams-quebec",
     "imlive-quebec",
     "liveprivates-quebec",
-    "top-5-webcams-quebec-2026",
     "jerkmate-vs-livejasmin",
     "bongacams-vs-jerkmate",
     "livejasmin-vs-bongacams",
 
-    "top-5-ai-girlfriends-quebec-2026",
-
     "choisir-site-rencontre",
     "adultfriendfinder-vs-sexmessenger",
     "dating-canada",
-    "rencontres-adultes-quebec",
-    "rencontres-adultes-montreal",
-    "rencontres-adultes-laval",
-    "rencontres-adultes-sherbrooke",
-    "rencontres-adultes-gatineau",
     "fling-avis-quebec",
     "waystomeet-avis-quebec",
 
     "sex-emulator-jeu-pc-adulte",
-    "hentai-heroes-avis-quebec",
     "harem-villa-avis-quebec",
-    "comix-harem-avis-quebec",
     "pornstar-harem-avis-quebec",
   ];
 
