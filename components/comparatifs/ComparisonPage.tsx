@@ -204,7 +204,11 @@ export default function ComparisonPage({
                         alt={offer.imageAlt}
                         fill
                         sizes={index === 0 ? "(max-width: 768px) 100vw, 45vw" : "(max-width: 768px) 100vw, 35vw"}
-                        className="object-cover transition duration-500 group-hover:scale-105"
+                        className={
+                          offer.image.includes("-logo.")
+                            ? "object-contain p-12 transition duration-500 group-hover:scale-105"
+                            : "object-cover transition duration-500 group-hover:scale-105"
+                        }
                         priority={index === 0}
                       />
                     ) : (

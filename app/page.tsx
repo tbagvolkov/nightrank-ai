@@ -621,7 +621,9 @@ function OfferBox({
                 <img
                   src={explicitImage || `/offres/${imageName}.png`}
                   alt={name}
-                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                  className={`w-full h-full transition-transform duration-500 hover:scale-110 ${
+                    explicitImage?.includes("-logo.") ? "object-contain p-10" : "object-cover"
+                  }`}
                 />
               </div>
 

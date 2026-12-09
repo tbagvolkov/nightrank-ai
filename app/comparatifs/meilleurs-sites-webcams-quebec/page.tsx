@@ -29,7 +29,7 @@ const sites = [
     note: "4.8/5",
     best: "Expérience moderne et recommandations",
     desc: "Une plateforme moderne conçue pour trouver rapidement des diffusions et des profils correspondant aux préférences de l’utilisateur.",
-    image: "/images/webcams/jerkmate-quebec.webp",
+    image: "/offres/jerkmate-brand.svg",
     imageAlt:
       "Présentation de Jerkmate dans le comparatif des sites webcams au Québec",
     visit: "/offres/jerkmate",
@@ -55,7 +55,7 @@ const sites = [
     note: "4.7/5",
     best: "Présentation premium et qualité visuelle",
     desc: "Une plateforme historique qui met l’accent sur la présentation, la qualité des diffusions et les interactions privées.",
-    image: "/images/webcams/livejasmin-quebec.webp",
+    image: "/offres/livejasmin-logo.svg",
     imageAlt:
       "Présentation de LiveJasmin, plateforme webcam premium accessible au Québec",
     visit: "/offres/livejasmin",
@@ -81,7 +81,7 @@ const sites = [
     note: "4.5/5",
     best: "Variété de catégories et salons publics",
     desc: "Une plateforme internationale reconnue pour son grand nombre de diffusions, ses catégories variées et son modèle orienté salons publics.",
-    image: "/offres/bongacams-premium.webp",
+    image: "/offres/bongacams-logo.svg",
     imageAlt:
       "Présentation de BongaCams dans le classement webcam Québec et Canada",
     visit: "/offres/bongacams",
@@ -107,7 +107,7 @@ const sites = [
     note: "4.4/5",
     best: "Expérience établie et approche traditionnelle",
     desc: "Une plateforme webcam établie qui conserve une approche plus classique, principalement centrée sur les échanges personnalisés.",
-    image: "/offres/imlive-premium.webp",
+    image: "/offres/imlive-brand.svg",
     imageAlt:
       "Présentation de ImLive, plateforme webcam classique disponible au Canada",
     visit:
@@ -134,7 +134,7 @@ const sites = [
     note: "4.3/5",
     best: "Sessions privées et interactions directes",
     desc: "Une plateforme particulièrement orientée vers les expériences privées, les échanges directs et les interactions personnalisées.",
-    image: "/images/webcams/liveprivates-quebec.webp",
+    image: "/offres/liveprivates-brand.svg",
     imageAlt:
       "Présentation de LivePrivates et de ses options privées au Québec",
     visit:
@@ -367,7 +367,11 @@ export default function MeilleursSitesWebcamsQuebec() {
                             ? "(max-width: 768px) 100vw, 45vw"
                             : "(max-width: 768px) 100vw, 35vw"
                         }
-                        className="object-cover transition duration-500 group-hover:scale-105"
+                        className={
+                          site.image.includes("-logo.")
+                            ? "object-contain p-12 transition duration-500 group-hover:scale-105"
+                            : "object-cover transition duration-500 group-hover:scale-105"
+                        }
                         priority={index === 0}
                       />
 

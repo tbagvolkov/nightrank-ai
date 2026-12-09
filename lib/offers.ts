@@ -20,7 +20,7 @@ export const offers: Offer[] = [
     rating: 4.8,
     affiliate:
       "https://t.ajrkmx1.com/197466/6224/0?po=6533&aff_sub5=SF_006OG000004lmDN",
-    image: "/offres/jerkmate.png",
+    image: "/offres/jerkmate-brand.svg",
     description:
       "Plateforme webcam moderne, populaire au Québec et au Canada, idéale pour une expérience rapide et personnalisée.",
     pros: [
@@ -44,7 +44,7 @@ export const offers: Offer[] = [
     rating: 4.7,
     affiliate:
       "https://ctwmsg.com/?performerName=&siteId=jasmin&categoryName=girl&pageName=listpage&prm[psid]=tbagvolkov&prm[pstool]=205_1&prm[psprogram]=revs&prm[campaign_id]=&subAffId=",
-    image: "/offres/livejasmin.png",
+    image: "/offres/livejasmin-logo.svg",
     description:
       "Plateforme webcam premium reconnue internationalement, adaptée aux visiteurs qui recherchent une expérience plus haut de gamme.",
     pros: [
@@ -68,7 +68,7 @@ export const offers: Offer[] = [
     rating: 4.5,
     affiliate:
       "https://t.acrsmartcam.com/197466/7683/0?po=6533&aff_sub5=SF_006OG000004lmDN",
-    image: "/offres/bongacams-premium.webp",
+    image: "/offres/bongacams-logo.svg",
     description:
       "Plateforme webcam connue pour sa grande variété de profils et de catégories, utile pour comparer plusieurs styles.",
     pros: [
