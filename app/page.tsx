@@ -60,9 +60,9 @@ const topPlatforms = [
 ];
 
 const webcams = [
-  ["Jerkmate", "4.8/5", "Plateforme webcam moderne et populaire.", "/offres/jerkmate"],
-  ["LiveJasmin", "4.7/5", "Expérience webcam haut de gamme.", "/offres/livejasmin"],
-  ["BongaCams", "4.5/5", "Grande variété de modèles en direct.", "/offres/bongacams"],
+  ["Jerkmate", "4.8/5", "Plateforme webcam moderne et populaire.", "/offres/jerkmate", "/offres/jerkmate-carte-hd.webp"],
+  ["LiveJasmin", "4.7/5", "Expérience webcam haut de gamme.", "/offres/livejasmin", "/offres/livejasmin-carte-hd.webp"],
+  ["BongaCams", "4.5/5", "Grande variété de modèles en direct.", "/offres/bongacams", "/offres/bongacams-carte-hd.webp"],
 ];
 
 const dating = [
@@ -617,12 +617,16 @@ function OfferBox({
               href={url}
               className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 hover:border-pink-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-pink-500/20 transition-all duration-300"
             >
-              <div className="h-64 rounded-2xl overflow-hidden border border-zinc-700 mb-5 bg-black">
+              <div className={`rounded-2xl overflow-hidden border border-zinc-700 mb-5 ${
+                explicitImage?.endsWith("-carte-hd.webp")
+                  ? "aspect-video bg-zinc-950"
+                  : "h-64 bg-black"
+              }`}>
                 <img
                   src={explicitImage || `/offres/${imageName}.png`}
                   alt={name}
                   className={`w-full h-full transition-transform duration-500 hover:scale-110 ${
-                    explicitImage?.includes("-logo.") ? "object-contain p-10" : "object-cover"
+                    explicitImage?.endsWith("-carte-hd.webp") ? "object-contain" : "object-cover"
                   }`}
                 />
               </div>

@@ -29,7 +29,7 @@ const sites = [
     note: "4.8/5",
     best: "Expérience moderne et recommandations",
     desc: "Une plateforme moderne conçue pour trouver rapidement des diffusions et des profils correspondant aux préférences de l’utilisateur.",
-    image: "/offres/jerkmate-brand.svg",
+    image: "/offres/jerkmate-carte-hd.webp",
     imageAlt:
       "Présentation de Jerkmate dans le comparatif des sites webcams au Québec",
     visit: "/offres/jerkmate",
@@ -42,7 +42,8 @@ const sites = [
     limits:
       "Les interactions privées et les fonctionnalités payantes peuvent rapidement augmenter le coût d’utilisation.",
     pricing:
-      "Accès initial gratuit, puis système de crédits pour les fonctions payantes.",
+      "Tarif et unité de facturation non vérifiés. Consultez le prix affiché avant d’accepter une session.",
+    pricingSource: null,
     ideal:
       "Les visiteurs qui privilégient une interface moderne et une découverte rapide des profils.",
   },
@@ -55,7 +56,7 @@ const sites = [
     note: "4.7/5",
     best: "Présentation premium et qualité visuelle",
     desc: "Une plateforme historique qui met l’accent sur la présentation, la qualité des diffusions et les interactions privées.",
-    image: "/offres/livejasmin-logo.svg",
+    image: "/offres/livejasmin-carte-hd.webp",
     imageAlt:
       "Présentation de LiveJasmin, plateforme webcam premium accessible au Québec",
     visit: "/offres/livejasmin",
@@ -68,7 +69,8 @@ const sites = [
     limits:
       "Le positionnement premium peut produire une facture plus élevée selon les profils et les options sélectionnés.",
     pricing:
-      "Inscription et exploration possibles sans abonnement obligatoire; crédits requis pour plusieurs interactions premium.",
+      "Certains nouveaux profils admissibles peuvent proposer un privé à 1,99 crédit/min (9,95 crédits pour 5 minutes). Ce n’est pas un tarif général.",
+    pricingSource: "https://livejasminwiki.com/newbies/",
     ideal:
       "Les utilisateurs qui recherchent une expérience plus haut de gamme et personnalisée.",
   },
@@ -81,7 +83,7 @@ const sites = [
     note: "4.5/5",
     best: "Variété de catégories et salons publics",
     desc: "Une plateforme internationale reconnue pour son grand nombre de diffusions, ses catégories variées et son modèle orienté salons publics.",
-    image: "/offres/bongacams-logo.svg",
+    image: "/offres/bongacams-carte-hd.webp",
     imageAlt:
       "Présentation de BongaCams dans le classement webcam Québec et Canada",
     visit: "/offres/bongacams",
@@ -94,7 +96,8 @@ const sites = [
     limits:
       "La qualité de présentation et de diffusion peut varier sensiblement d’un profil à l’autre.",
     pricing:
-      "Consultation de salons publics, puis jetons pour les pourboires, demandes et sessions privées.",
+      "Privé standard : 60 jetons/min par défaut (300 jetons pour 5 minutes), réglable de 30 à 250 selon le profil. Privé intégral : 90 jetons/min par défaut.",
+    pricingSource: "https://bongamodels.com/model-faq?id=makeMoney",
     ideal:
       "Les visiteurs qui souhaitent explorer beaucoup de catégories avant de choisir une interaction payante.",
   },
@@ -107,7 +110,7 @@ const sites = [
     note: "4.4/5",
     best: "Expérience établie et approche traditionnelle",
     desc: "Une plateforme webcam établie qui conserve une approche plus classique, principalement centrée sur les échanges personnalisés.",
-    image: "/offres/imlive-brand.svg",
+    image: "/offres/imlive-carte-hd.webp",
     imageAlt:
       "Présentation de ImLive, plateforme webcam classique disponible au Canada",
     visit:
@@ -121,7 +124,8 @@ const sites = [
     limits:
       "Le design et l’organisation peuvent sembler plus traditionnels que ceux des plateformes plus récentes.",
     pricing:
-      "Système de crédits dont l’utilisation dépend du profil et du type de session sélectionné.",
+      "L’aide indique 0,98 à 5,80 crédits par minute ou par session, selon le profil. Les crédits achetés expirent après 30 jours, ou plus tôt si les conditions le prévoient.",
+    pricingSource: "https://imlive.com/help/CsTopic.aspx?sid=6776",
     ideal:
       "Les utilisateurs qui préfèrent une expérience webcam classique et centrée sur les échanges privés.",
   },
@@ -134,7 +138,7 @@ const sites = [
     note: "4.3/5",
     best: "Sessions privées et interactions directes",
     desc: "Une plateforme particulièrement orientée vers les expériences privées, les échanges directs et les interactions personnalisées.",
-    image: "/offres/liveprivates-brand.svg",
+    image: "/offres/liveprivates-carte-hd.webp",
     imageAlt:
       "Présentation de LivePrivates et de ses options privées au Québec",
     visit:
@@ -148,7 +152,8 @@ const sites = [
     limits:
       "Le catalogue et les salons publics peuvent sembler moins étendus que sur les plateformes les plus importantes.",
     pricing:
-      "Accès à la plateforme, puis crédits nécessaires pour les interactions privées et certaines fonctions.",
+      "Tarif non vérifié. Avant de payer, vérifiez le montant, la devise et les conditions d’une éventuelle offre de bienvenue.",
+    pricingSource: null,
     ideal:
       "Les visiteurs qui accordent plus d’importance aux interactions privées qu’aux grands salons publics.",
   },
@@ -368,14 +373,10 @@ export default function MeilleursSitesWebcamsQuebec() {
                             : "(max-width: 768px) 100vw, 35vw"
                         }
                         className={
-                          site.image.includes("-logo.")
-                            ? "object-contain p-12 transition duration-500 group-hover:scale-105"
-                            : "object-cover transition duration-500 group-hover:scale-105"
+                          "object-contain transition duration-500 group-hover:scale-105"
                         }
                         priority={index === 0}
                       />
-
-                      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/5 to-transparent md:bg-gradient-to-r md:from-transparent md:to-zinc-950/40" />
 
                       <div className="absolute left-4 top-4 rounded-xl border border-white/20 bg-black/70 px-4 py-2 text-xl font-black backdrop-blur">
                         {site.rank}
@@ -456,9 +457,10 @@ export default function MeilleursSitesWebcamsQuebec() {
           </h2>
 
           <p className="mb-7 max-w-3xl leading-7 text-gray-400">
-            Ce tableau résume le positionnement de chaque plateforme. Les prix
-            exacts ne sont pas affichés, car ils peuvent changer selon les
-            forfaits, les promotions et les profils.
+            Tarifs relevés dans la documentation des plateformes le 10 décembre 2026.
+            Les crédits et les jetons ne sont pas des dollars. Nous n’avons pas
+            confirmé le prix des forfaits en dollars canadiens depuis le Québec.
+            Avant d’acheter, vérifiez la devise, les taxes et le montant total.
           </p>
 
           <table className="w-full min-w-[850px] text-left">
@@ -468,7 +470,7 @@ export default function MeilleursSitesWebcamsQuebec() {
                 <th className="px-3 py-4">Plateforme</th>
                 <th className="px-3 py-4">Note</th>
                 <th className="px-3 py-4">Meilleur pour</th>
-                <th className="px-3 py-4">Tarification</th>
+                <th className="px-3 py-4">Tarif de la session</th>
                 <th className="px-3 py-4">Accès</th>
               </tr>
             </thead>
@@ -491,6 +493,16 @@ export default function MeilleursSitesWebcamsQuebec() {
                   <td className="px-3 py-5">{site.best}</td>
                   <td className="max-w-xs px-3 py-5 text-sm">
                     {site.pricing}
+                    {site.pricingSource && (
+                      <a href={site.pricingSource} className="mt-2 block text-pink-400 underline">
+                        Source {site.name}
+                      </a>
+                    )}
+                    {site.name === "ImLive" && (
+                      <a href="https://imlive.com/disclaimer.aspx" className="mt-2 block text-pink-400 underline">
+                        Conditions d’expiration
+                      </a>
+                    )}
                   </td>
                   <td className="px-3 py-5">Québec / Canada</td>
                 </tr>
@@ -661,6 +673,14 @@ export default function MeilleursSitesWebcamsQuebec() {
               La plupart des plateformes n’utilisent pas un abonnement mensuel
               unique pour toutes les fonctions. Elles proposent plutôt une
               monnaie virtuelle sous forme de crédits ou de jetons.
+            </p>
+
+            <p className="mt-4 leading-8 text-gray-300">
+              Pour estimer le coût d’une session à la minute, divisez le prix
+              total de votre forfait par le nombre de crédits ou de jetons
+              utilisables. Multipliez ensuite ce coût unitaire par le tarif
+              affiché et par la durée prévue. La dépense au paiement reste le
+              prix du forfait entier, même si la session n’en utilise qu’une partie.
             </p>
 
             <div className="mt-7 space-y-4">
